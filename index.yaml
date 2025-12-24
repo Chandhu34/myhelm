@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  prem:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2025-12-24T07:29:05.901445716Z"
+    description: A Helm chart for Kubernetes
+    digest: 0052d8b280c2fc1f474b18f1cde642c72d75a482a5443ed9e6dfcee7548b72f7
+    name: prem
+    type: application
+    urls:
+    - prem-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-12-24T07:29:05.900902919Z"
